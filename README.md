@@ -1,91 +1,78 @@
-<div align="center">
+<h1 align="center">Hey <img src="https://raw.githubusercontent.com/SP-XD/SP-XD/refs/heads/main/images/Developer.gif" height="30px" width="30px"> I'm Khudaija Harmain</h1> <a href="./assets/elegant-romantic-date-night.mp4">
+<video src="./assets/elegant-romantic-date-night.mp4" alt="Elegant romantic animation" width="100%" autoplay loop muted playsinline controls></video>
+</a> <p align="center"><a href="./assets/elegant-romantic-date-night.mp4">▶ Open the live video</a></p>
 
-Khudaija Harmain
-
-Computer Science & Engineering Student | Hackathon Enthusiast | Aspiring Developer
-
-<a href="https://github.com/25harmaink-dotcom">
-<img src="https://img.shields.io/badge/GitHub-25harmaink--dotcom-181717?style=for-the-badge&logo=github" alt="GitHub profile" />
-</a>
-<a href="https://www.linkedin.com/in/khudaija-harmain-4661a9383/">
-  <img src="https://img.shields.io/badge/LinkedIn-Khudaija%20Harmain-0A66C2?style=for-the-badge&logo=linkedin" alt="LinkedIn profile" />
-</a> </div> <div align="center">
-  <a href="https://pin.it/1eoLbBQ9w">
-    <img src="https://capsule-render.vercel.app/api?type=rect&color=F5EFC6&height=130&section=header&text=Watch%20my%20Jarvis%20animation&fontSize=30&fontColor=4D0E12&animation=fadeIn&fontAlignY=55" alt="Watch my Jarvis animation on Pinterest" width="100%" />
-  </a>
-    
-
-  <a href="https://pin.it/1eoLbBQ9w"><strong>▶ Open the live video on Pinterest</strong></a>
-</div>
-
-About Me
-
-I am a first-year Computer Science and Engineering student at Ramdeobaba University, Nagpur. I enjoy building practical software, learning new technologies, and participating in hackathons where I can turn ideas into working solutions.
+📌 About Me
 
 •
-Currently learning and improving my skills in Python, JavaScript, and web development
+💡 <em>✏️ A sentence about you and what you do.</em>
 
-•
-Interested in software development, problem-solving, and innovative projects
-
-•
-Open to learning, collaborating, and contributing to meaningful projects
-
-•
-Based in Nagpur, Maharashtra, India
-
-Technologies I Use
+📊 GitHub Stats & Trophies
 
 <p align="center">
-<img src="https://skillicons.dev/icons?i=python,javascript,html,css,git,github,vscode,figma" alt="Python, JavaScript, HTML, CSS, Git, GitHub, VS Code and Figma" />
+<a href="https://www.gitskins.com/github-profile-readme-generator?utm_source=github_readme&amp;utm_medium=readme&amp;utm_campaign=header_image&amp;utm_content=25harmaink-dotcom"><img src="https://www.gitskins.com/api/section/stats?username=25harmaink-dotcom&theme=github-dark&mode=dark" alt="25harmaink-dotcom's GitHub Stats" width="49%" /></a>
+  <img src="https://streak-stats.demolab.com/?user=25harmaink-dotcom&theme=nightowl&hide_border=true&cache_seconds=86400" alt="25harmaink-dotcom's GitHub Streak" width="49%" />
+</p> <p align="center">
+  <img src="https://www.gitskins.com/api/section/stack?username=25harmaink-dotcom&theme=github-dark&mode=dark" alt="Top Languages" />
+</p>
+<p align="center">
+  <img src="https://www.gitskins.com/api/section/stats?username=25harmaink-dotcom&theme=github-dark&mode=dark" alt="Khudaija Harmain's GitHub Trophies" />
+</p>
+<p align="center">
+  <img height="280em" src="https://www.gitskins.com/api/section/heatmap?username=25harmaink-dotcom&theme=github-dark&mode=dark" alt="25harmaink-dotcom's Activity Graph" />
 </p>
 
-Featured Projects
+🛠️ Languages & Tools
 
-<a href="https://github.com/25harmaink-dotcom/smart-kisan-platform">
-<img src="https://github-readme-stats.vercel.app/api/pin/?username=25harmaink-dotcom&repo=smart-kisan-platform&hide_border=true&bg_color=F5EFC6&title_color=4D0E12&text_color=4A2E27&icon_color=A5BCD6&border_color=4A2E27" alt="Smart Kisan Platform" />
-</a>
-<a href="https://github.com/25harmaink-dotcom/innovare">
-  <img src="https://github-readme-stats.vercel.app/api/pin/?username=25harmaink-dotcom&repo=innovare&hide_border=true&bg_color=F5EFC6&title_color=4D0E12&text_color=4A2E27&icon_color=A5BCD6&border_color=4A2E27" alt="Innovare" />
-</a>
 
-Live GitHub Statistics
-
-<p align="center">
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=25harmaink-dotcom&show_icons=true&hide_border=true&bg_color=F5EFC6&title_color=4D0E12&text_color=4A2E27&icon_color=A5BCD6&border_color=4A2E27&rank_icon=github&include_all_commits=true" alt="Khudaija's GitHub statistics" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=25harmaink-dotcom&layout=compact&hide_border=true&bg_color=F5EFC6&title_color=4D0E12&text_color=4A2E27&icon_color=A5BCD6&border_color=4A2E27&langs_count=8" alt="Khudaija's top languages" />
-</p> <p align="center">
-  <img src="https://streak-stats.demolab.com?user=25harmaink-dotcom&background=F5EFC6&stroke=4A2E27&ring=4D0E12&fire=4D0E12&currStreakNum=4D0E12&sideNums=4D0E12&currStreakLabel=4A2E27&sideLabels=4A2E27&dates=4A2E27&hide_border=true" alt="Khudaija's GitHub contribution streak" />
-</p> <p align="center">
-  <img src="https://github-profile-trophy.vercel.app/?username=25harmaink-dotcom&theme=flat&no-frame=true&no-bg=true&margin-w=8&row=1" alt="GitHub trophies" width="100%" />
-</p>
-
-Contribution Activity
+Programming Languages
 
 
 
+<p align="center"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" alt="JavaScript" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/typescript/typescript-original.svg" alt="TypeScript" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="Python" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/java/java-original.svg" alt="Java" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/cplusplus/cplusplus-original.svg" alt="C++" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/php/php-original.svg" alt="PHP" width="48" height="48" style="margin: 4px;" /></p>
+
+
+Frontend
 
 
 
+<p align="center"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/react/react-original.svg" alt="React" width="48" height="48" style="margin: 4px;" /> <img src="https://cdn.worldvectorlogo.com/logos/nextjs-2.svg" alt="Next.js" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original.svg" alt="HTML5" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original.svg" alt="CSS3" width="48" height="48" style="margin: 4px;" /> <img src="https://www.vectorlogo.zone/logos/tailwindcss/tailwindcss-icon.svg" alt="Tailwind CSS" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/bootstrap/bootstrap-plain.svg" alt="Bootstrap" width="48" height="48" style="margin: 4px;" /></p>
+
+
+Backend
 
 
 
+<p align="center"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/nodejs/nodejs-original.svg" alt="Node.js" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/express/express-original.svg" alt="Express.js" width="48" height="48" style="margin: 4px;" /></p>
+
+
+Database
 
 
 
+<p align="center"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original.svg" alt="MySQL" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/postgresql/postgresql-original.svg" alt="PostgreSQL" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mongodb/mongodb-original.svg" alt="MongoDB" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/redis/redis-original.svg" alt="Redis" width="48" height="48" style="margin: 4px;" /> <img src="https://www.vectorlogo.zone/logos/sqlite/sqlite-icon.svg" alt="SQLite" width="48" height="48" style="margin: 4px;" /></p>
 
-Connect With Me
 
-<p align="center">
-<a href="https://github.com/25harmaink-dotcom">
-    <img src="https://img.shields.io/badge/GitHub-Follow%20me-4D0E12?style=for-the-badge&logo=github&logoColor=F5EFC6" alt="Follow me on GitHub" />
-  </a>
-  <a href="https://www.linkedin.com/in/khudaija-harmain-4661a9383/">
-    <img src="https://img.shields.io/badge/LinkedIn-Connect%20with%20me-A5BCD6?style=for-the-badge&logo=linkedin&logoColor=4D0E12" alt="Connect with me on LinkedIn" />
-  </a>
-</p> <div align="center">
+DevOps & Cloud
 
-Thanks for visiting my profile!
 
-<img src="https://capsule-render.vercel.app/api?type=rect&color=231815&height=70&section=footer" alt="Footer banner" width="100%" /> </div>
+
+<p align="center"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/docker/docker-original.svg" alt="Docker" width="48" height="48" style="margin: 4px;" /> <img src="https://www.vectorlogo.zone/logos/kubernetes/kubernetes-icon.svg" alt="Kubernetes" width="48" height="48" style="margin: 4px;" /> <img src="https://www.vectorlogo.zone/logos/amazon_aws/amazon_aws-icon.svg" alt="AWS" width="48" height="48" style="margin: 4px;" /> <img src="https://www.vectorlogo.zone/logos/google_cloud/google_cloud-icon.svg" alt="Google Cloud" width="48" height="48" style="margin: 4px;" /> <img src="https://www.vectorlogo.zone/logos/microsoft_azure/microsoft_azure-icon.svg" alt="Azure" width="48" height="48" style="margin: 4px;" /> <img src="https://www.vectorlogo.zone/logos/jenkins/jenkins-icon.svg" alt="Jenkins" width="48" height="48" style="margin: 4px;" /></p>
+
+
+Tools
+
+
+
+<p align="center"><img src="https://www.vectorlogo.zone/logos/git-scm/git-scm-icon.svg" 
+
+alt="Git" width="48" height="48" style="margin: 4px;" /> <img src="https://www.vectorlogo.zone/logos/visualstudio_code/visualstudio_code-icon.svg" alt="VS Code" width="48" height="48" style="margin: 4px;" /> <img src="https://www.vectorlogo.zone/logos/figma/figma-icon.svg" alt="Figma" width="48" height="48" style="margin: 4px;" /> <img src="https://www.vectorlogo.zone/logos/getpostman/getpostman-icon.svg" alt="Postman" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/webpack/webpack-original.svg" alt="Webpack" width="48" height="48" style="margin: 4px;" /> <img src="https://www.vectorlogo.zone/logos/vitejsdev/vitejsdev-icon.svg" alt="Vite" width="48" height="48" style="margin: 4px;" /></p>
+
+🔗 Connect with Me
+
+<p align="center"><a href="https://www.linkedin.com/in/khudaija-harmain-4661a9383/" target="_blank"><img src="https://raw.githubusercontent.com/gauravghongde/social-icons/9d939e1c5b7ea4a24ac39c3e4631970c0aa1b920/SVG/Color/LinkedIN.svg" alt="LinkedIN" width="40" height="40" style="margin: 0 8px;"/></a> <a href="https://github.com/25harmaink-dotcom" target="_blank"><img src="https://github.com/25harmaink-dotcom.png?size=80" alt="GitHub" width="40" height="40" style="margin: 0 8px;"/></a></p> <picture>
+<source media="(prefers-color-scheme: dark)" srcset="https://www.gitskins.com/api/section/heatmap?username=25harmaink-dotcom&theme=github-dark&mode=dark" />
+  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/heatmap?username=25harmaink-dotcom&theme=github-dark&mode=dark" />
+  <img alt="github-snake" src="https://www.gitskins.com/api/section/heatmap?username=25harmaink-dotcom&theme=github-dark&mode=dark" />
+</picture> <div align="center"> </div> <p align="center">Khudaija Harmain · <a href="https://www.gitskins.com/readme-generator?template=community-creative-dev-rt3x">creative dev</a> template by <a href="https://www.gitskins.com/creators/himanshu201031">@himanshu201031</a> · generated with <a href="https://www.gitskins.com/github-profile-readme-generator?utm_source=github_readme&amp;utm_medium=readme&amp;utm_campaign=footer&amp;utm_content=25harmaink-dotcom">GitSkins</a></p>
 
